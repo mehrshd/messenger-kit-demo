@@ -1,16 +1,102 @@
-# React + Vite
+# Messenger Kit Showcase
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A real-world messaging application built with **[messenger-kit](https://www.npmjs.com/package/messenger-kit)** — demonstrating how a reusable backend toolkit can power a complete messaging experience.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Messenger Kit Showcase is a frontend application built to demonstrate the practical capabilities of `messenger-kit`, a custom Node.js and TypeScript package developed to simplify backend integration and accelerate application development.
 
-## React Compiler
+Rather than rebuilding backend infrastructure and communication logic from scratch, this project uses the package as its backend foundation, allowing the frontend to focus on the user experience and application features.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Built With
 
-## Expanding the ESLint configuration
+- **React** — Component-based user interface
+- **Vite** — Development environment and build tooling
+- **TypeScript / JavaScript** — Application development
+- **messenger-kit** — Custom backend toolkit
+- **React Query** — Server-state management
+- **Tailwind CSS** — Styling and UI development
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Purpose
+
+This project serves as a practical showcase of `messenger-kit` in a real application environment.
+
+It demonstrates the integration between a frontend application and a reusable backend package, highlighting the benefits of modular architecture, code reusability, and separation of concerns.
+
+## Architecture
+
+The application follows a package-driven architecture:
+
+- **Frontend:** Handles the user interface and client-side interactions.
+- **Backend:** Powered by `messenger-kit`.
+- **Database:** Managed by the backend infrastructure.
+- **Communication:** The frontend communicates with the backend through its API.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- A configured and running `messenger-kit` backend
+- Required database services configured for the backend
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/mehrshd/messenger-kit-showcase.git
+cd messenger-kit-demo
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+### Environment Variables
+
+Create a `.env` file in the project root and configure the required environment variables.
+
+Example:
+
+```env
+VITE_API_URL=http://localhost:4000
+```
+
+Replace the URL with your deployed backend address when running against a production environment.
+
+### Run Development Server
+
+```bash
+npm run dev
+```
+
+### Initialize Database
+
+```bash
+npx messenger-kit migrate
+```
+
+### Check Migration Status
+```bash
+npx messenger-kit migrate:status
+```
+
+### run package
+
+```bash
+npx messenger-kit
+```
+
+## Related Project
+
+**messenger-kit** is the custom backend package powering this application.
+
+- [messenger-kit on npm](https://www.npmjs.com/package/messenger-kit)
+
+## License
+
+This project is currently available for demonstration and development purposes. Licensing details will be added when finalized.
