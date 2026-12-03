@@ -7,10 +7,10 @@ import { ArrowRight, LoaderCircle } from "lucide-react";
 
 import Field from "../../core/design/input";
 
-import imagePassWord from "../../../public/images/Keyhole-Lock-Circle--Streamline-Plump.svg";
-import imageEmail from "../../../public/images/Email-2--Streamline-Cyber (2).png";
-import imageName from "../../../public/images/User-Identifier-Card--Streamline-Flex (3).png";
-import imageUser from "../../../public/images/User-Circle-Single--Streamline-Flex.svg";
+// import imagePassWord from "../../../public/images/Keyhole-Lock-Circle--Streamline-Plump.svg";
+// import imageEmail from "../../../public/images/Email-2--Streamline-Cyber (2).png";
+// import imageName from "../../../public/images/User-Identifier-Card--Streamline-Flex (3).png";
+// import imageUser from "../../../public/images/User-Circle-Single--Streamline-Flex.svg";
 
 import Notification from "../../core/design/notification";
 
@@ -18,6 +18,11 @@ import {
     register,
     verifyRegister,
 } from "../../core/services/api/auth/register/register";
+
+const imagePassWord = "/images/Keyhole-Lock-Circle--Streamline-Plump.svg";
+const imageEmail = "/images/Email-2--Streamline-Cyber (2).png";
+const imageName = "/images/User-Identifier-Card--Streamline-Flex (3).png";
+const imageUser = "/images/User-Circle-Single--Streamline-Flex.svg";
 
 const Register = () => {
     const [step, setStep] = useState(1);

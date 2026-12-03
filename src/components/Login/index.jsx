@@ -5,8 +5,8 @@ import { LoaderCircle, ArrowRight } from "lucide-react";
 
 import Field from "../../core/design/input";
 
-import imagePassWord from "../../../public/images/Keyhole-Lock-Circle--Streamline-Plump.svg";
-import imageEmail from "../../../public/images/Email-2--Streamline-Cyber (2).png";
+// import imagePassWord from "../../../public/images/Keyhole-Lock-Circle--Streamline-Plump.svg";
+// import imageEmail from "../../../public/images/Email-2--Streamline-Cyber (2).png";
 
 import Notification from "../../core/design/notification";
 import LoginRes from "../../core/services/api/auth/login/login";
@@ -16,6 +16,9 @@ import { useMutation } from "@tanstack/react-query";
 import Navigate from "../../core/custom/navigate";
 import VerifyCode from "../verifycode";
 import ForgotPass from "./forgotpassword";
+
+const imagePassWord = "/images/Keyhole-Lock-Circle--Streamline-Plump.svg";
+const imageEmail = "/images/Email-2--Streamline-Cyber (2).png";
 
 const requiresTwoFactor = (data) => {
     return (
